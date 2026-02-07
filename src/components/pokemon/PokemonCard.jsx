@@ -6,7 +6,7 @@ export const PokemonCard = ({ id }) => {
       <div className="card-image-placeholder">IMG</div>
       <div className="card-info">
         <span className="id-number">Nº {id}00</span>
-        <h3>Pokemon Name</h3>
+        <h3>Nombre pokemon</h3>
         <span className="type-badge">Grass</span>
       </div>
     </div>
